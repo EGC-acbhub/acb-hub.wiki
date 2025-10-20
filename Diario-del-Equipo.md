@@ -1,0 +1,31 @@
+El siguiente diario de equipo contiene el historial de las reuniones y decisiones de interés tomadas durante el desarrollo del proyecto
+
+# acb-hub
+* Grupo 3
+* Curso escolar: 2025/2026
+* Asignatura: Evolución y gestión de la configuración
+## Miembros del grupo (en orden alfabético según apellido): 
+* [Alcaraz Zambrano, Manuel](https://github.com/alcarazzam)
+* [Espinosa Elías, Emilio](https://github.com/emilio-espinosa)
+* [García León, Guillermo](https://github.com/GuilleGL)
+* [Masa Calderón, Alfonso](https://github.com/Fonx95)
+* [Molins López, Alexis](https://github.com/alemollop)
+
+# Resumen de total de reuniones empleadas en el equipo
+* Total de reuniones: TR
+* Total de reuniones presenciales: TRP
+* Total de reuniones virtuales: TRV
+* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de tiempo empleado en reuniones virtuales: TTRP
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+## ACTA 2025-01
+* Asistentes: Manuel, Emilio, Guillermo, Alfonso, Alexis
+* Acuerdos tomados:
+  * Acuerdo 2025-01-01: elección de temática del proyecto
+  * Acuerdo 2025-01-02: redacción del acta fundacional
+## ACTA 2025-02
+* Asistentes: Manuel, Emilio, Guillermo, Alfonso, Alexis
+* Acuerdos tomados:
+  * Acuerdo 2025-02-01: repartición de WorkItems entre miembros del grupo
+  * Acuerdo 2024-02-02: acuerdo del modelo de ramas y de CI/CD
