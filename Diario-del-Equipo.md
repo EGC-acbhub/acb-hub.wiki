@@ -28,4 +28,9 @@ El siguiente diario de equipo contiene el historial de las reuniones y decisione
 * Asistentes: Manuel, Emilio, Guillermo, Alfonso, Alexis
 * Acuerdos tomados:
   * Acuerdo 2025-02-01: repartición de WorkItems entre miembros del grupo
-  * Acuerdo 2024-02-02: acuerdo del modelo de ramas y de CI/CD
+  * Acuerdo 2025-02-02: acuerdo del modelo de ramas y de CI/CD
+## ACTA 2025-03
+* Asistentes: Manuel, Emilio, Guillermo, Alfonso, Alexis
+* Acuerdos tomados:
+  * Acuerdo 2025-03-01: refactorización del acta fundacional
+  * Acuerdo 2025-03-02: repartición de tareas próximas (configurar modelo CI/CD y cambiar logo y nombre dentro de la app)
