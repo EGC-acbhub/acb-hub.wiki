@@ -34,3 +34,7 @@ El siguiente diario de equipo contiene el historial de las reuniones y decisione
 * Acuerdos tomados:
   * Acuerdo 2025-03-01: refactorización del acta fundacional
   * Acuerdo 2025-03-02: repartición de tareas próximas (configurar modelo CI/CD y cambiar logo y nombre dentro de la app)
+## ACTA 2025-04
+* Asistentes: Guillermo, Alfonso, Manuel
+* Acuerdos tomados:
+  * Acuerdo 2025-04-01: repartición de tareas tras marcha de Emilio
