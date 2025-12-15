@@ -12,11 +12,11 @@ El siguiente diario de equipo contiene el historial de las reuniones y decisione
 * [Molins López, Alexis](https://github.com/alemollop)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 4
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 4
+* Total de tiempo empleado en reuniones presenciales: 0
+* Total de tiempo empleado en reuniones virtuales: 6 horas 30 minutos
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2025-01
