@@ -10,7 +10,7 @@
 | ---------------------------------------------------------- | ----------- |
 | [Masa Calderon, Alfonso](https://github.com/Fonx95) | 10 |
 | [Alcaraz Zambrano, Manuel](https://github.com/) | - |
-| [García León, Guillermo](https://github.com/) | - |
+| [García León, Guillermo](https://github.com/) | 10 |
 | [Esoinosa Elías, Emilio](https://github.com/) | 0 |
 | [Molins López, Alexis](https://github.com/) | 0 |
 
