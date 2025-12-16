@@ -69,12 +69,12 @@ Desde la perspectiva del usuario, el sistema se articula en torno a la gestión 
 **A. Gestión y Creación de DataSets:**
 El flujo comienza con la creación de nuevos *DataSets*. El usuario autenticado puede iniciar un proceso de carga de datos donde:
 * Se define la metadata principal del *DataSet* (Título, Descripción, Tags y Liga).
-* Se cargan los ficheros de datos. El sistema trata estos ficheros como componentes individuales (`BasketModel`), aunque un mismo *DataSet* puede estar compuesto por varios ficheros, permitiendo al usuario dividir o estructurar su conjunto de datos a voluntad.
+* Se cargan los ficheros de datos. El sistema trata estos ficheros como componentes individuales, aunque un mismo *DataSet* puede estar compuesto por varios ficheros, permitiendo al usuario dividir o estructurar su conjunto de datos a voluntad.
 
 **B. Funcionalidades de Edición y Visualización:**
 Una vez creado, el sistema ofrece herramientas para mantener y visualizar la salud y el historial del *DataSet*:
-* **Edición de Metadatos:** Se permite la edición de la metadata principal, asegurando que los ficheros de datos (`BasketModel`) presentes en el formulario no causen errores de serialización o validación de los campos principales.
-* **Historial de Ediciones (`DSChangeLog`):** Se ha implementado un sistema robusto que registra cada actualización de metadatos. Este historial se visualiza de forma resumida, mostrando únicamente un índice, el usuario y la fecha de la modificación. Un botón "View" despliega los detalles completos (título, descripción, liga y tags) de ese cambio.
+* **Edición de Metadatos:** Se permite la edición de la metadata principal, asegurando que los ficheros de datos presentes en el formulario no causen errores de serialización o validación de los campos principales.
+* **Historial de Ediciones:** Se ha implementado un sistema robusto que registra cada actualización de metadatos. Este historial se visualiza de forma resumida, mostrando únicamente un índice, el usuario y la fecha de la modificación. Un botón "View" despliega los detalles completos (título, descripción, liga y tags) de ese cambio.
 * **Métricas de Uso:** Se contabiliza el **número de descargas** de cada *DataSet*.
 * **Visualización y Descarga:** El usuario puede visualizar los metadatos y ficheros asociados, así como descargar el *DataSet* completo.
 * **Integración Externa:** Se ha desarrollado una característica de **"Embeddable badge"** que permite a otros sistemas enlazar o mostrar la información del *DataSet* de forma simple.
@@ -274,7 +274,7 @@ Este ejercicio ilustra el ciclo completo de evolución y gestión de la configur
 
 ### 8.1. Conclusiones
 
-El proyecto ha logrado establecer un **hub de datos de baloncesto estable y funcional** sobre una **arquitectura moderna (Python/Flask)** basada en el patrón **Repository y Servicios abstractos**, lo que garantiza mantenibilidad y escalabilidad. La implementación de un **proceso CI/CD robusto** con GitHub Actions y el uso de pruebas exhaustivas han asegurado una alta calidad del código. La funcionalidad de **Historial de Cambios** (`DSChangeLog`) añade una capa crucial de trazabilidad de datos, un requisito fundamental en cualquier sistema de gestión de activos de información.
+El proyecto ha logrado establecer un **hub de datos de baloncesto estable y funcional** sobre una **arquitectura moderna (Python/Flask)** basada en el patrón **Repository y Servicios abstractos**, lo que garantiza mantenibilidad y escalabilidad. La implementación de un **proceso CI/CD robusto** con GitHub Actions y el uso de pruebas exhaustivas han asegurado una alta calidad del código. La funcionalidad de **Historial de Cambios** añade una capa crucial de trazabilidad de datos, un requisito fundamental en cualquier sistema de gestión de activos de información.
 
 ### 8.2. Trabajo Futuro
 
