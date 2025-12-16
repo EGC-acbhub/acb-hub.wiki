@@ -32,11 +32,9 @@
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | Dificultad |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Masa Calderon, Alfonso](https://github.com/Fonx95) | 47 | 10 | 985 | 5 | 5 | WI-Viewing minor edit history | H |
-| [Alcaraz Zambrano, Manuel](https://github.com/) | - | - | - | - | - | - | - |
+| [Alcaraz Zambrano, Manuel](https://github.com/alcarazzam) | 50 | 20 | 278 | 5 | 5 | WI-Badge, WI-Downloads counter | M,L |
 | [García León, Guillermo](https://github.com/) | 50 | 15 | 5000 | 34 | 4 | WI-Newdataset, WI-Fakenodo | Obligatorios |
-| [Esoinosa Elías, Emilio](https://github.com/) | - | - | - | - | - | - | - |
-| [Molins López, Alexis](https://github.com/) | - | - | - | - | - | - | - |
-| **TOTAL** | - | - | - | - | - | | H (2)/M(2)/L(2) |
+| **TOTAL** | - | - | - | - | - | | H (1)/M(1)/L(1) |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
@@ -263,7 +261,7 @@ Este ejercicio ilustra el ciclo completo de evolución y gestión de la configur
     ```bash
     git checkout main
     git merge trunk
-    git tag v1.1.0 # Versión actualizada
+    git tag 2.1 # Versión actualizada
     git push origin main --tags
     ```
     El *tag* activa el pipeline de CD, que despliega automáticamente la versión `v1.1.0` en Koyeb.com.
