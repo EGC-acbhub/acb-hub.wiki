@@ -9,10 +9,8 @@
 | Miembro                                                    | Implicación |
 | ---------------------------------------------------------- | ----------- |
 | [Masa Calderon, Alfonso](https://github.com/Fonx95) | 10 |
-| [Alcaraz Zambrano, Manuel](https://github.com/) | - |
+| [Alcaraz Zambrano, Manuel](https://github.com/alcarazzam) | 10 |
 | [García León, Guillermo](https://github.com/) | 10 |
-| [Esoinosa Elías, Emilio](https://github.com/) | 0 |
-| [Molins López, Alexis](https://github.com/) | 0 |
 
 ## Enlaces de interés:
 
