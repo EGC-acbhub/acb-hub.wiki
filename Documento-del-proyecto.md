@@ -33,7 +33,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Masa Calderon, Alfonso](https://github.com/Fonx95) | 47 | 10 | 985 | 5 | 5 | WI-Viewing minor edit history | H |
 | [Alcaraz Zambrano, Manuel](https://github.com/) | - | - | - | - | - | - | - |
-| [García León, Guillermo](https://github.com/) | 50 | 15 | 5000 | - | 4 | WI-Newdataset, WI-Fakenodo | Obligatorios |
+| [García León, Guillermo](https://github.com/) | 50 | 15 | 5000 | 34 | 4 | WI-Newdataset, WI-Fakenodo | Obligatorios |
 | [Esoinosa Elías, Emilio](https://github.com/) | - | - | - | - | - | - | - |
 | [Molins López, Alexis](https://github.com/) | - | - | - | - | - | - | - |
 | **TOTAL** | - | - | - | - | - | | H (2)/M(2)/L(2) |
