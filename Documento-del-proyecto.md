@@ -33,7 +33,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Masa Calderon, Alfonso](https://github.com/Fonx95) | 47 | 10 | 985 | 5 | 5 | WI-Viewing minor edit history | H |
 | [Alcaraz Zambrano, Manuel](https://github.com/) | - | - | - | - | - | - | - |
-| [García León, Guillermo](https://github.com/) | - | - | - | - | - | - | - |
+| [García León, Guillermo](https://github.com/) | 50 | 15 | - | - | - | - | - |
 | [Esoinosa Elías, Emilio](https://github.com/) | - | - | - | - | - | - | - |
 | [Molins López, Alexis](https://github.com/) | - | - | - | - | - | - | - |
 | **TOTAL** | - | - | - | - | - | | H (2)/M(2)/L(2) |
